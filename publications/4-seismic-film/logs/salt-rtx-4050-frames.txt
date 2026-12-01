@@ -1,0 +1,7 @@
+# Tensyum-Seismic: the SHA-256 of the frames the NVIDIA GeForce RTX 4050 Laptop rendered, 23 November 2026, computed from
+# the three colour planes the run saved (the run's own log was not kept). The same SHA-256 the GitHub Mac printed.
+#
+  7c2aec6a863f8fd7b49c02bfbb3a20087a3b1163328258c36bc941b6515db9f8  film_r.npy
+  60e659f7905fc9217e8f19a363b9ab2f58ee6fe225d255d60c16c990d4b1486a  film_g.npy
+  19f2f997cd66bf3c1267c5dcbe6c46dcc0baf5d2a4bcd5a3719a4750a8e3d2a4  film_b.npy
+  90593d034f629703b8ad839791b492b54b8911a1ec9b74b07a95966288c1b4e8  film r+g+b

@@ -1,0 +1,9 @@
+# Tensyum-Seismic: Mamute in Tensyum on the NVIDIA GeForce RTX 4050 Laptop, 24 November 2026 (650). The lines naming the
+# program's arrays, steps and channels are left out; a saved file is named without its folder. Nothing else is changed.
+#
+device: NVIDIA GeForce RTX 4050 Laptop GPU — Tensyum Ignix: PTX from the Kernel IR through NVIDIA's driver, sm_89 — runtime: tensyum (Rust)
+saved traces-650.npy
+energy = 40254254.51
+state sha256 1c02a7ce97764567baf80a4e8957af5e30796b23300e2dc0266aa47339720e5a
+1001 kernel runs, 137587.2 M pixels updated in 44621.0 ms (3083 Mpx/s), 1 measurements
+exit 0

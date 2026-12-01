@@ -1,0 +1,13 @@
+the machine: card at rest 6.8 W (20% of the time busy at the resting clock: the display), 122 MiB used, compute processes [], CPU load 1.55
+warm round (not counted)
+round 1: Tensyum 1.781 s (card 2505 MHz, 60 C, 56.06 W)
+round 1: Devito 2.400 s (card 2505 MHz, 59 C, 52.31 W)
+round 2: Tensyum 1.740 s (card 2505 MHz, 61 C, 58.44 W)
+round 2: Devito 2.500 s (card 2505 MHz, 59 C, 53.40 W)
+round 3: Tensyum 1.691 s (card 2505 MHz, 60 C, 57.06 W)
+round 3: Devito 2.500 s (card 2505 MHz, 59 C, 53.32 W)
+
+the bits: the gather the same SHA-256 on Ignix and on the ignix engine; against Devito's, the rms of the difference over the rms of its traces 1.36e-04
+Tensyum: median 1.740 s (range 1.691-1.781)
+Devito: median 2.500 s (range 2.400-2.500); Tensyum 1.44x faster
+exit 0

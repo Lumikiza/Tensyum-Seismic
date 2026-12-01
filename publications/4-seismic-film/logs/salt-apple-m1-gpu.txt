@@ -1,0 +1,9 @@
+# Tensyum-Seismic: the lines a GitHub-hosted Mac (Apple M1, its GPU through Metal) wrote, 23 November 2026, run 45243773073.
+# what: the salt dome's shot at 512^3 filmed by the program (case M2); the run's other cases (a fluid case) are left out.
+#
+2026-11-23T19:02:23.5680090Z binary c832c3e6338e58a1
+2026-11-23T19:05:50.5862660Z M2: ok, wall 197.4 s, run block 186830.8 ms
+2026-11-23T19:05:53.3428660Z   7c2aec6a863f8fd7b49c02bfbb3a20087a3b1163328258c36bc941b6515db9f8  film_r.npy
+2026-11-23T19:05:53.3768350Z   3e2d7902b939d3138fc5f691517153ba8a673bb44333f86478a77ae49506490c  plane.npy
+2026-11-23T19:06:01.8701610Z   90593d034f629703b8ad839791b492b54b8911a1ec9b74b07a95966288c1b4e8  film r+g+b
+2026-11-23T19:06:01.8970280Z   energy = 2453952.775

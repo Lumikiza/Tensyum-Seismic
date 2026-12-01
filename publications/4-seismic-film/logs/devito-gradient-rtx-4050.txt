@@ -1,0 +1,17 @@
+the machine: card at rest 13.3 W (92% of the time busy at the resting clock: the display), 122 MiB used, compute processes [], CPU load 1.24
+warm round (not counted)
+round 1: Tensyum 0.331 s (card 2505 MHz, 51 C, 33.18 W)
+round 1: Devito, its package 2.730 s (card 2520 MHz, 50 C, 27.21 W)
+round 1: Devito, the transpose by hand 2.020 s (card 2520 MHz, 50 C, 28.66 W)
+round 2: Tensyum 0.328 s (card 2520 MHz, 51 C, 36.20 W)
+round 2: Devito, its package 2.790 s (card 2520 MHz, 51 C, 28.76 W)
+round 2: Devito, the transpose by hand 2.590 s (card 2520 MHz, 52 C, 30.51 W)
+round 3: Tensyum 0.454 s (card 2505 MHz, 54 C, 39.94 W)
+round 3: Devito, its package 2.950 s (card 2505 MHz, 52 C, 29.18 W)
+round 3: Devito, the transpose by hand 2.070 s (card 2505 MHz, 52 C, 27.94 W)
+
+the bits: Tensyum's gradient against the transpose by hand, correlation 1.0000000, relative L2 1.86e-05
+Tensyum: median 0.331 s (range 0.328-0.454)
+Devito, its package: median 2.790 s (range 2.730-2.950); Tensyum 8.42x faster
+Devito, the transpose by hand: median 2.070 s (range 2.020-2.590); Tensyum 6.25x faster
+exit 0
